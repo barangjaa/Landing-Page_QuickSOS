@@ -732,10 +732,9 @@
   
     .figma-container {
       width: 100%;
-      max-width: 440px;
-      height: 90vh;
-      min-height: 930px;
-      margin: 0 auto 28px;
+      max-width: 380px;    /* Pas dengan rasio layar HP agar tidak ada sisa hitam di samping */
+      height: 750px;       /* Cukup tinggi untuk layar HP utuh + bar bawah Figma */
+      margin: 0 auto 28px; /* Otomatis rata tengah */
       background: #12121a;
       border: 1px solid var(--border-accent);
       border-radius: 28px;
