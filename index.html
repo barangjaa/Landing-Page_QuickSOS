@@ -18,7 +18,7 @@
   <header class="navbar">
     <div class="container nav-content">
       <a href="index.html" class="brand">
-        <span class="brand-icon">⚡</span>
+        <img src="assets/gambar/logo_quicksos.png" alt="Logo QuickSOS" class="brand-icon" />
         <span class="brand-name">Quick<span>SOS</span></span>
       </a>
 
@@ -42,7 +42,7 @@
     <section class="hero">
       <div class="container hero-grid">
         <div class="hero-text reveal">
-          <div class="badge">🛡️ Your Emergency Assistance</div>
+          <div class="badge"><i data-lucide="shield-alert"></i> Your Emergency Assistance</div>
           <h1>Minta Bantuan Darurat <span>Tanpa Membuka HP</span></h1>
           <p class="hero-desc">
             QuickSOS adalah aplikasi keselamatan darurat yang dirancang untuk memberikan respon cepat dalam situasi kritis. Dengan satu tombol, Anda dapat meminta bantuan dengan cepat.
@@ -80,12 +80,7 @@
           <div class="phone-frame">
             <div class="phone-notch"></div>
             <div class="phone-screen">
-              <!--
-                NANTI KALAU VIDEO SUDAH SIAP:
-                Hapus komentar pada tag <video> di bawah ini, dan hapus div .video-placeholder.
-              -->
-              
-              <video autoplay loop muted playsinline class="hero-video">
+                     <video autoplay loop muted playsinline class="hero-video">
                 <source src="assets/hero/hero-demo.mp4" type="video/mp4" />
               </video>
               
@@ -105,7 +100,7 @@
 
         <div class="features-grid">
           <article class="feature-card featured-card reveal">
-            <div class="feature-icon">🔊</div>
+            <div class="feature-icon"><i data-lucide="volume-2"></i></div>
             <h3>Pemicu Tombol Volume 3 Detik</h3>
             <p>
               Langsung menelepon dan mengirim lokasi terkini ke kontak darurat tanpa perlu membuka kunci layar HP. Cukup tahan tombol volume selama 3 detik.
@@ -113,7 +108,7 @@
           </article>
 
           <article class="feature-card reveal">
-            <div class="feature-icon">⏰</div>
+            <div class="feature-icon"><i data-lucide="clock"></i></div>
             <h3>Jadwal Otomatis Anti Human Error</h3>
             <p>
               Atur jam aktif otomatis sesuai rutinitas Anda—misalnya nonaktif pukul 18.00–07.00 saat berada di rumah, sehingga Anda bebas menekan tombol volume tanpa khawatir salah kirim SOS.
@@ -121,7 +116,7 @@
           </article>
 
           <article class="feature-card reveal">
-            <div class="feature-icon">🔔</div>
+            <div class="feature-icon"><i data-lucide="bell-ring"></i></div>
             <h3>Kontrol Cepat via Notifikasi</h3>
             <p>
               Saat sistem QuickSOS menyala, notifikasi aktif akan muncul di bar status (seperti notifikasi VPN) lengkap dengan tombol nonaktifkan instan tanpa perlu membuka aplikasi.
@@ -129,7 +124,7 @@
           </article>
 
           <article class="feature-card reveal">
-            <div class="feature-icon">📡</div>
+            <div class="feature-icon"><i data-lucide="phone-call"></i></div>
             <h3>2 Metode: Pulsa &amp; WhatsApp</h3>
             <p>
               Berbagi lokasi dan panggilan darurat bisa melalui jaringan seluler (pulsa), WhatsApp, atau keduanya secara fleksibel sesuai kebutuhan dan kondisi sinyal Anda.
@@ -137,7 +132,7 @@
           </article>
 
           <article class="feature-card reveal">
-            <div class="feature-icon">☁️</div>
+            <div class="feature-icon"><i data-lucide="cloud"></i></div>
             <h3>Sinkronisasi Aman dengan Firebase</h3>
             <p>
               Dilengkapi metode Sign In terhubung ke Firebase. Kontak darurat, histori insiden, dan biodata Anda tersimpan aman di cloud dan tidak hilang meski berganti perangkat.
@@ -145,12 +140,13 @@
           </article>
 
           <article class="feature-card reveal">
-            <div class="feature-icon">🌗</div>
+            <div class="feature-icon"><i data-lucide="moon"></i></div>
             <h3>Dukungan Mode Gelap &amp; Terang</h3>
             <p>
               Tersedia pilihan Dark Mode dan Light Mode agar tampilan aplikasi tetap nyaman dilihat di berbagai kondisi pencahayaan.
             </p>
           </article>
+        </div>
         </div>
       </div>
     </section>
@@ -227,6 +223,7 @@
     </div>
   </footer>
 
+  <script src="https://unpkg.com/lucide@latest"></script>
   <script src="script.js"></script>
 </body>
 </html>

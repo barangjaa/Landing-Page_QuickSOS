@@ -93,14 +93,11 @@
   }
   
   .brand-icon {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 34px;
-    height: 34px;
-    border-radius: 10px;
-    background: var(--accent-gradient);
-    font-size: 1rem;
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+    border-radius: 8px;
+    display: block;
   }
   
   .brand-name span {
@@ -428,6 +425,37 @@
   .feature-card p {
     color: var(--text-secondary);
     font-size: 0.93rem;
+  }
+
+  .feature-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    background: rgba(124, 58, 237, 0.15);
+    border: 1px solid rgba(167, 139, 250, 0.25);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #a78bfa; /* Warna garis outline icon */
+    margin-bottom: 18px;
+  }
+  
+  .feature-icon svg {
+    width: 24px;
+    height: 24px;
+    stroke-width: 1.8;
+  }
+  
+  /* Jika badge Hero juga pakai Lucide */
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .badge svg {
+    width: 16px;
+    height: 16px;
   }
   
   /* Preview UI Section (Potongan Screenshot + Fade-out) */

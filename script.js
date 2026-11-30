@@ -104,4 +104,9 @@ document.addEventListener("DOMContentLoaded", () => {
   } else {
     revealElements.forEach((el) => el.classList.add("visible"));
   }
+
+  // Render semua icon outline dari Lucide
+  if (window.lucide) {
+    lucide.createIcons();
+  }
 });
