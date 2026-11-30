@@ -731,7 +731,15 @@
     }
   
     .figma-container {
-      height: 70vh;
-      min-height: 460px;
+      width: 100%;
+      max-width: 440px;   /* Lebar ideal untuk tampilan HP + sedikit ruang UI Figma */
+      height: 120vh;
+      min-height: 930px;
+      margin: 0 auto 28px; /* Tengah secara horizontal, jarak bawah 28px */
+      background: #12121a;
+      border: 1px solid var(--border-accent);
+      border-radius: 28px; /* Dibuat lebih membulat biar mirip frame HP */
+      overflow: hidden;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
     }
   }
